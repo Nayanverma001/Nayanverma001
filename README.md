@@ -35,7 +35,7 @@
         Right now I'm sharpening my fundamentals in <b>Data Structures, Algorithms, and System Design</b> while shipping practical projects from first principles.
       </p>
       <p>
-        <sub><i>goal: write clean code, design with restraint, build tools that last.</i></sub>
+        <sub><i>GOAL: BE THE BEST IN MY MIND i AM ALWAYS THE BEST .</i></sub>
       </p>
     </td>
     <td width="36%" align="center" valign="middle">
