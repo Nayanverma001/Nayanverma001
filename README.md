@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Nayan Verma — Monochrome Halftone Solar System" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Nayan Verma Monochrome Halftone Solar System" width="100%" />
 
-<br />
+<br /><br />
 
-<h1>Nayan Verma</h1>
+<img src="./assets/name-title.png" alt="Nayan Verma" width="330" />
 
 <p><sub><b>COMPUTATIONAL &amp; DATA SCIENCE &nbsp;·&nbsp; VIT BHOPAL UNIVERSITY</b></sub></p>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1200&color=C9D1D9&center=true&vCenter=true&width=520&height=28&lines=building+clean+software+from+first+principles.;code.+design.+ship.+repeat.;less+noise.+more+craft." alt="Typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1200&color=C9D1D9&center=true&vCenter=true&width=520&height=28&lines=building+minimal+daily+use+case+software.;clean+code.+quiet+design.+real+utility.;less+noise.+more+craft." alt="Typing tagline" />
 </a>
 
-<p><sub>Focused on minimal design, reliable engineering, and turning ideas into real products.</sub></p>
+<p><sub>Focused on minimal design, reliable engineering, and turning ideas into everyday tools.</sub></p>
 
 </div>
 
@@ -20,22 +20,22 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `01` &nbsp; About
+<p><img src="./assets/title-about.png" alt="01 About" height="36" /></p>
 
 <table width="100%" border="0">
   <tr>
     <td width="64%" valign="middle">
       <p>
-        <b>Nayan</b> here — an Integrated M.Tech student in <b>CSE (Computational &amp; Data Science)</b> at <b>VIT Bhopal University</b>.
+        <b>Nayan</b> here, an Integrated M.Tech student in <b>CSE (Computational &amp; Data Science)</b> at <b>VIT Bhopal University</b>.
       </p>
       <p>
-        I enjoy designing and engineering fast, practical software across full-stack web apps, desktop tools, and AI-powered systems.
+        I build minimal daily use case software across web apps and desktop utilities that stay fast, clean, and genuinely helpful.
       </p>
       <p>
-        Right now I'm focused on sharpening my fundamentals in <b>Data Structures, Algorithms, System Design &amp; Applied AI</b> while shipping projects that solve real problems.
+        Right now I'm sharpening my fundamentals in <b>Data Structures, Algorithms, and System Design</b> while shipping practical projects from first principles.
       </p>
       <p>
-        <sub><i>goal: write clean code, design with restraint, build systems that last.</i></sub>
+        <sub><i>goal: write clean code, design with restraint, build tools that last.</i></sub>
       </p>
     </td>
     <td width="36%" align="center" valign="middle">
@@ -70,26 +70,26 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `02` &nbsp; Selected Work
+<p><img src="./assets/title-work.png" alt="02 Selected Work" height="36" /></p>
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
-| **[VAANI](https://github.com/Nayanverma001/VAANI)** | Multilingual desktop voice dictation app with local & BYOK routing. | `Electron` · `React 19` · `TS` · `WebGPU` |
-| **[Learnify AI](https://github.com/Nayanverma001/LEARNIFY-)** | AI study workspace with interactive lessons, bilingual tutor & SM-2 flashcards. | `React` · `Express 5` · `MongoDB` · `FastAPI` |
-| **[bite4byte](https://github.com/Nayanverma001/bite4byte)** | *FoodCycle* — surplus food marketplace connecting donors with NGOs & community buyers. | `JavaScript` · `Web` |
-| **[Stationery Mgmt](https://github.com/Nayanverma001/NAYAN-VERMA-PROJECT-)** | Desktop billing & inventory utility with automated totals and input validation. | `Python` · `Tkinter` |
+| **[VAANI](https://github.com/Nayanverma001/VAANI)** | Multilingual desktop voice dictation utility built for everyday typing workflows. | `Electron` · `React 19` · `TS` · `WebGPU` |
+| **[Learnify](https://github.com/Nayanverma001/LEARNIFY-)** | Focused study workspace with interactive lessons, bilingual tutor & spaced repetition flashcards. | `React` · `Express 5` · `MongoDB` · `FastAPI` |
+| **[bite4byte](https://github.com/Nayanverma001/bite4byte)** | *FoodCycle*, a surplus food marketplace connecting donors with NGOs and community buyers. | `JavaScript` · `Web` |
+| **[Stationery Mgmt](https://github.com/Nayanverma001/NAYAN-VERMA-PROJECT-)** | Desktop billing and inventory utility with automated totals and input validation. | `Python` · `Tkinter` |
 
 <br />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `03` &nbsp; Tech Stack
+<p><img src="./assets/title-stack.png" alt="03 Tech Stack" height="36" /></p>
 
 <div align="center">
   <br />
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nodejs,express,mongodb,vite&theme=dark" alt="Languages & Frameworks" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nodejs,express,mongodb,vite&theme=dark" alt="Languages and Frameworks" />
   <br />
-  <img src="https://skillicons.dev/icons?i=electron,threejs,fastapi,html,css,git,github,vscode&theme=dark" alt="Tools & Platforms" />
+  <img src="https://skillicons.dev/icons?i=electron,threejs,fastapi,html,css,git,github,vscode&theme=dark" alt="Tools and Platforms" />
   <br />
 </div>
 
@@ -97,7 +97,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `04` &nbsp; Stats & Activity
+<p><img src="./assets/title-stats.png" alt="04 Stats and Activity" height="38" /></p>
 
 <div align="center">
 
@@ -121,4 +121,4 @@
 
 <br />
 
-<img src="./assets/footer-strip.svg" width="100%" alt="Crafted with intent — Nayan Verma" />
+<img src="./assets/footer-strip.svg" width="100%" alt="Crafted with intent Nayan Verma" />
