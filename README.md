@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Nayan Verma Monochrome Halftone Solar System" width="100%" />
+<img src="./assets/solar-system.svg" alt="Nayan Verma Monochrome Halftone Solar System" width="100%" />
 
 <br /><br />
 
