@@ -117,6 +117,10 @@
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nayanverma001&bg_color=0b0d12&color=c9d1d9&line=cba6f7&point=f0f6fc&area=true&area_color=cba6f7&hide_border=false&custom_title=Contribution%20Activity&radius=12&border_color=262b36" alt="Contribution Activity Graph" />
 
+<br /><br />
+
+<img width="100%" src="https://raw.githubusercontent.com/Nayanverma001/Nayanverma001/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
 </div>
 
 <br />
