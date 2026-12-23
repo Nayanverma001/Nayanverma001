@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Nayan Verma — Monochrome Halftone Signal Field" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Nayan Verma — Monochrome Halftone Solar System" width="100%" />
 
 <br />
 
@@ -9,10 +9,10 @@
 <p><sub><b>COMPUTATIONAL &amp; DATA SCIENCE &nbsp;·&nbsp; VIT BHOPAL UNIVERSITY</b></sub></p>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1200&color=C9D1D9&center=true&vCenter=true&width=520&height=28&lines=building+voice+tools+%26+AI+workspaces.;shipping+VAANI+%26+Learnify+AI.;less+noise.+cleaner+systems.+more+craft." alt="Typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3200&pause=1200&color=C9D1D9&center=true&vCenter=true&width=520&height=28&lines=building+clean+software+from+first+principles.;code.+design.+ship.+repeat.;less+noise.+more+craft." alt="Typing tagline" />
 </a>
 
-<p><sub>Obsessed with sleek interfaces, reliable systems, and turning ideas into real software.</sub></p>
+<p><sub>Focused on minimal design, reliable engineering, and turning ideas into real products.</sub></p>
 
 </div>
 
@@ -29,13 +29,13 @@
         <b>Nayan</b> here — an Integrated M.Tech student in <b>CSE (Computational &amp; Data Science)</b> at <b>VIT Bhopal University</b>.
       </p>
       <p>
-        I build quiet, fast, practical software — from low-latency multilingual desktop dictation to bilingual AI study workspaces and full-stack web apps.
+        I enjoy designing and engineering fast, practical software across full-stack web apps, desktop tools, and AI-powered systems.
       </p>
       <p>
-        Currently shipping <b>VAANI</b> (Electron · React 19 · WebGPU) and <b>Learnify AI</b> (React · Express 5 · MongoDB · FastAPI), while sharpening my fundamentals in <b>Data Structures, Algorithms &amp; System Design</b>.
+        Right now I'm focused on sharpening my fundamentals in <b>Data Structures, Algorithms, System Design &amp; Applied AI</b> while shipping projects that solve real problems.
       </p>
       <p>
-        <sub><i>goal: write clean code, design with restraint, ship things that last.</i></sub>
+        <sub><i>goal: write clean code, design with restraint, build systems that last.</i></sub>
       </p>
     </td>
     <td width="36%" align="center" valign="middle">
@@ -60,8 +60,8 @@
   <img src="https://img.shields.io/badge/GITHUB-0b0d12?style=for-the-badge&logo=github&logoColor=f0f6fc" height="30" alt="GitHub" />
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/Nayanverma001/VAANI/releases">
-  <img src="https://img.shields.io/badge/VAANI_RELEASES-0b0d12?style=for-the-badge&logo=electron&logoColor=c9d1d9" height="30" alt="VAANI Releases" />
+<a href="https://github.com/Nayanverma001?tab=repositories">
+  <img src="https://img.shields.io/badge/PROJECTS-0b0d12?style=for-the-badge&logo=codeblocks&logoColor=c9d1d9" height="30" alt="Projects" />
 </a>
 
 </div>
@@ -74,8 +74,8 @@
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
-| **[VAANI](https://github.com/Nayanverma001/VAANI)** | System-wide multilingual voice dictation for desktop across 20 languages with BYOK & local Whisper + Ollama support. | `Electron` · `React 19` · `TS` · `WebGPU` |
-| **[Learnify AI](https://github.com/Nayanverma001/LEARNIFY-)** | Focused AI study workspace featuring interactive whiteboard lessons, bilingual Socratic tutor (EN/HI/Hinglish) & SM-2 flashcards. | `React` · `Express 5` · `MongoDB` · `FastAPI` |
+| **[VAANI](https://github.com/Nayanverma001/VAANI)** | Multilingual desktop voice dictation app with local & BYOK routing. | `Electron` · `React 19` · `TS` · `WebGPU` |
+| **[Learnify AI](https://github.com/Nayanverma001/LEARNIFY-)** | AI study workspace with interactive lessons, bilingual tutor & SM-2 flashcards. | `React` · `Express 5` · `MongoDB` · `FastAPI` |
 | **[bite4byte](https://github.com/Nayanverma001/bite4byte)** | *FoodCycle* — surplus food marketplace connecting donors with NGOs & community buyers. | `JavaScript` · `Web` |
 | **[Stationery Mgmt](https://github.com/Nayanverma001/NAYAN-VERMA-PROJECT-)** | Desktop billing & inventory utility with automated totals and input validation. | `Python` · `Tkinter` |
 
