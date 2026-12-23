@@ -638,13 +638,6 @@
     <circle cx="-1.20" cy="-1.10" r="3.10" fill="#c9d1d9" opacity="0.9"/>
   </g>
 </g>
-<rect x="275" y="48" width="350" height="168" rx="4" stroke="#f0f6fc" stroke-opacity="0.72" stroke-width="1.15"/>
-<rect x="275" y="48" width="350" height="20" rx="4" fill="#0b0d12" fill-opacity="0.72"/>
-<line x1="275" y1="68" x2="625" y2="68" stroke="#f0f6fc" stroke-opacity="0.30" stroke-width="0.9"/>
-<circle cx="289" cy="58" r="2.2" fill="#f0f6fc" opacity="0.68"/>
-<circle cx="299" cy="58" r="2.2" fill="#f0f6fc" opacity="0.35"/>
-<circle cx="309" cy="58" r="2.2" fill="#cba6f7" opacity="0.9"/>
-<text x="615" y="61.5" text-anchor="end" fill="#e6edf3" opacity="0.82" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" letter-spacing="1.4">NV // SOLAR.SYS</text>
 <path d="M20 30 V20 H30 M880 30 V20 H870 M20 230 V240 H30 M880 230 V240 H870" stroke="#484f58" stroke-width="1"/>
 <text x="36" y="242" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.5">COMPUTATIONAL &amp; DATA SCIENCE</text>
 <text x="864" y="242" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.5">23.2599° N, 77.4126° E</text>
